@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS MANOJDB.PUBLIC.DAILY_SALES_SUMMARY (
+  order_date DATE,
+  product VARCHAR,
+  total_orders INT,
+  revenue DECIMAL(12,2)
+);
